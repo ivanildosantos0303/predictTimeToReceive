@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data (optional: uncomment if datasets are large or private)
+# datasets/raw/
+# datasets/processed/
+# *.parquet
+
+# MLflow
+mlruns/
+
+# IDE / OS
+.idea/
+.DS_Store
+*.ipynb_checkpoints/
+
+# Env
+.env
+.env.local
